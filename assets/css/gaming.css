@@ -1,0 +1,1043 @@
+
+/* ==========================================================
+   PLAYTANKS.RU — DARK GAMING DESIGN
+   Version: 1.0
+   Изменяется только CSS. HTML и структура сайта не затрагиваются.
+   ========================================================== */
+
+/* ---------- 1. Цветовая система ---------- */
+
+:root {
+    --pt-bg: #171b20;
+    --pt-bg-secondary: #1d232b;
+    --pt-card: #222831;
+    --pt-card-hover: #29313c;
+    --pt-border: #343d49;
+
+    --pt-accent: #f5a623;
+    --pt-accent-hover: #ffbd4a;
+    --pt-accent-dark: #c98212;
+
+    --pt-text: #e8edf2;
+    --pt-text-secondary: #aab4c0;
+    --pt-text-muted: #7f8b99;
+
+    --pt-white: #ffffff;
+    --pt-radius: 9px;
+
+    --pt-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+    --pt-shadow-hover: 0 10px 28px rgba(0, 0, 0, 0.4);
+}
+
+/* ---------- 2. Основные элементы ---------- */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--pt-bg);
+    color: var(--pt-text);
+    font-family: "Roboto", Arial, sans-serif;
+    line-height: 1.65;
+}
+
+::selection {
+    background: var(--pt-accent);
+    color: #171b20;
+}
+
+a {
+    color: var(--pt-accent);
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+a:focus,
+a:hover {
+    color: var(--pt-accent-hover);
+    text-decoration: none;
+}
+
+p {
+    color: var(--pt-text);
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--pt-border);
+}
+
+/* ---------- 3. Шапка сайта ---------- */
+
+header {
+    background: #1d232b;
+    border-bottom: 1px solid var(--pt-border);
+
+    -webkit-box-shadow: 0 4px 18px rgba(0, 0, 0, .25);
+    -moz-box-shadow: 0 4px 18px rgba(0, 0, 0, .25);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, .25);
+}
+
+.site-branding {
+    float: left;
+}
+
+.site-branding .logo-link {
+    display: inline-block;
+    margin-right: 5px;
+    vertical-align: middle;
+}
+
+.site-branding .text-logo {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+a.site-title {
+    font-size: 36px;
+    color: var(--pt-white);
+    margin-top: 20px;
+    margin-bottom: 0;
+    line-height: 1.1;
+    display: inline-block;
+    font-weight: 800;
+    letter-spacing: -.8px;
+}
+
+a.site-title:hover,
+a.site-title:focus {
+    text-decoration: none;
+    color: var(--pt-accent);
+}
+
+.site-description {
+    margin-bottom: 30px;
+    color: var(--pt-text-muted);
+}
+
+/* ---------- 4. Главное меню ---------- */
+
+ul.h-menu li {
+    display: inline-block;
+    float: left;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 40px 15px;
+}
+
+.h-menu a,
+.list-item a {
+    color: var(--pt-text);
+}
+
+.h-menu a {
+    text-transform: uppercase;
+    transition: color .2s ease;
+}
+
+.h-menu a:hover,
+.h-menu a:focus {
+    color: var(--pt-accent);
+    text-decoration: none;
+}
+
+.h-menu a.promo-li {
+    color: #171b20;
+    background: var(--pt-accent);
+    border-radius: 25px;
+    padding: 7px 15px;
+    font-weight: 800;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.h-menu a.promo-li:hover {
+    color: #171b20;
+    background: var(--pt-accent-hover);
+    text-decoration: none;
+}
+
+/* ---------- 5. Главная страница ---------- */
+
+.main-page {
+    margin-bottom: 50px;
+}
+
+.main-page h2 {
+    margin-bottom: 25px;
+    color: var(--pt-white);
+    font-weight: 800;
+    letter-spacing: -.4px;
+}
+
+.main-page h2 strong,
+.main-page h4 strong {
+    color: var(--pt-accent);
+    border-bottom: 3px solid var(--pt-accent);
+    padding-bottom: 7px;
+}
+
+.main-page h4 {
+    color: var(--pt-white);
+}
+
+.main-page .sidebar h4 {
+    margin-bottom: 25px;
+}
+
+.main-page .topmargin {
+    margin-top: 45px;
+}
+
+.topmargin {
+    margin-top: 20px;
+}
+
+/* ---------- 6. Верхний блок публикаций ---------- */
+
+.top-posts {
+    background: #171b20 url(/uploads/bg1.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 15px 0;
+    position: relative;
+}
+
+/* ---------- 7. Большая карточка ---------- */
+
+.big-item,
+.mini-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--pt-radius);
+    background: var(--pt-card);
+}
+
+.big-item-img img {
+    max-width: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.big-item:hover .big-item-img img {
+    transform: scale(1.035);
+}
+
+.big-item-img:before {
+    background: linear-gradient(
+        0deg,
+        rgba(12, 16, 21, .96) 0%,
+        rgba(12, 16, 21, .55) 40%,
+        rgba(12, 16, 21, 0) 100%
+    );
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.big-item-title {
+    color: var(--pt-white);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 10px 35px 30px;
+    z-index: 2;
+}
+
+.big-item-title h3 {
+    font-family: poppins, sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    width: 80%;
+    color: var(--pt-white);
+    line-height: 1.3;
+}
+
+.big-item-title time {
+    font-size: 14px;
+    font-style: italic;
+    color: #c4ccd5;
+}
+
+.big-item-title .fa-calendar:before {
+    margin-right: 2px;
+}
+
+.big-item-title a,
+.mini-item-title a {
+    color: var(--pt-white);
+    text-decoration: none;
+}
+
+.big-item-title a:hover,
+.big-item-title a:focus,
+.mini-item-title a:hover,
+.mini-item-title a:focus {
+    color: var(--pt-accent);
+    text-decoration: none;
+}
+
+/* ---------- 8. Маленькие карточки ---------- */
+
+.mini-one {
+    margin-bottom: 13px;
+}
+
+.mini-item-img {
+    position: relative;
+    overflow: hidden;
+}
+
+.mini-item-img img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.mini-item:hover .mini-item-img img {
+    transform: scale(1.05);
+}
+
+.mini-item-img:before {
+    background: linear-gradient(
+        0deg,
+        rgba(12, 16, 21, .95) 0%,
+        rgba(12, 16, 21, .35) 60%,
+        transparent 100%
+    );
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.mini-item-title {
+    color: var(--pt-white);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px 20px 7px;
+    z-index: 2;
+}
+
+.mini-item-title h3 {
+    display: none;
+    font-family: poppins, sans-serif;
+    font-size: 18px;
+    line-height: 1.333;
+    letter-spacing: -.6px;
+    color: var(--pt-white);
+}
+
+/* ---------- 9. Списки публикаций ---------- */
+
+.list-item {
+    margin-bottom: 30px;
+    background: var(--pt-card);
+    border: 1px solid var(--pt-border);
+    border-radius: var(--pt-radius);
+    overflow: hidden;
+    transition: transform .25s ease, box-shadow .25s ease,
+                border-color .25s ease;
+}
+
+.list-item:hover {
+    transform: translateY(-4px);
+    border-color: rgba(245, 166, 35, .55);
+    box-shadow: var(--pt-shadow-hover);
+}
+
+.list-item a {
+    color: var(--pt-text);
+}
+
+.list-item a:hover,
+.list-item a:focus {
+    color: var(--pt-accent);
+    text-decoration: none;
+}
+
+.list-item-img {
+    overflow: hidden;
+}
+
+.list-item-img img {
+    max-width: 100%;
+    height: 183px;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+
+.list-item:hover .list-item-img img {
+    transform: scale(1.04);
+}
+
+.list-item h3 {
+    color: var(--pt-white);
+    padding: 0 15px;
+    font-weight: 700;
+}
+
+.list-item p {
+    color: var(--pt-text-secondary);
+    padding: 0 15px;
+}
+
+/* ---------- 10. Заголовки страниц ---------- */
+
+.category-page h1,
+.post-page h1 {
+    font-weight: 800;
+    color: var(--pt-white);
+    text-transform: uppercase;
+    letter-spacing: -.5px;
+}
+
+.post-page h1.post-title {
+    text-transform: none;
+}
+
+.post-page h1 {
+    border-bottom: 1px solid var(--pt-border);
+    padding: 10px 0;
+    margin-bottom: 0;
+}
+
+.post-page article h2 {
+    color: var(--pt-white);
+    font-weight: 800;
+    line-height: 1.35;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.post-page article h3 {
+    color: var(--pt-accent);
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.post-page article h2,
+.post-page article h3 {
+    margin-top: 25px;
+}
+
+.post-page article h4,
+.post-page article h5 {
+    color: var(--pt-white);
+}
+
+.post-page article {
+    color: var(--pt-text);
+    line-height: 1.8;
+}
+
+.post-page article p {
+    margin-bottom: 18px;
+}
+
+.post-page article strong {
+    color: #f3f5f7;
+}
+
+.post-page article ul,
+.post-page article ol {
+    padding-left: 25px;
+}
+
+article ul li {
+    margin-bottom: 7px;
+}
+
+article ul li,
+article ol li {
+    padding-bottom: 7px;
+}
+
+.category-page,
+.post-page article {
+    margin-bottom: 85px;
+}
+
+/* ---------- 11. Изображения ---------- */
+
+.post-img {
+    max-width: 100%;
+    border-radius: var(--pt-radius);
+}
+
+.post-page article img {
+    max-width: 870px;
+    height: auto;
+    border-radius: 6px;
+}
+
+img.shop-img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ---------- 12. Боковая колонка ---------- */
+
+.sidebar {
+    margin-bottom: 50px;
+}
+
+.sidebar h2 {
+    font-family: poppins, sans-serif;
+    font-size: 18px;
+    line-height: 1.333;
+    letter-spacing: -.6px;
+    margin: 5px 0 15px;
+    color: var(--pt-white);
+    font-weight: 700;
+}
+
+.sidebar a {
+    color: var(--pt-text);
+    transition: color .2s ease;
+}
+
+.sidebar a:hover,
+.sidebar a:focus {
+    text-decoration: none;
+    color: var(--pt-accent);
+}
+
+/* ---------- 13. Блоки и цитаты ---------- */
+
+blockquote {
+    background: #292f38;
+    border-left: 4px solid var(--pt-accent);
+    border-radius: 0 7px 7px 0;
+    color: var(--pt-text);
+    font-weight: 600;
+    padding: 15px 20px;
+    margin: 25px 0;
+}
+
+.pre-other-content {
+    margin-bottom: 20px;
+}
+
+/* ---------- 14. Таблицы ---------- */
+
+article table {
+    width: 100%;
+    border: 1px solid var(--pt-border);
+    border-collapse: collapse;
+    margin-bottom: 25px;
+    color: var(--pt-text);
+    background: var(--pt-card);
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+article table thead th {
+    font-weight: 700;
+    text-align: left;
+    border: none;
+    padding: 13px 15px;
+    background: #303945;
+    color: var(--pt-accent);
+    font-size: 14px;
+    border-right: 1px solid var(--pt-border);
+}
+
+article table tbody td {
+    text-align: left;
+    border: 1px solid var(--pt-border);
+    padding: 11px 15px;
+    font-size: 14px;
+    vertical-align: top;
+    color: var(--pt-text);
+}
+
+article table thead tr th:first-child,
+.table tbody tr td:first-child {
+    border-left: none;
+}
+
+article table thead tr th:last-child,
+.table tbody tr td:last-child {
+    border-right: none;
+}
+
+article table tbody tr:nth-child(even) {
+    background: #29313b;
+}
+
+/* ---------- 15. Кнопки скачивания ---------- */
+
+a.dl-mod {
+    min-height: 50px;
+    padding: 14px 35px;
+    font-weight: 800;
+    text-transform: uppercase;
+    border: 1px solid var(--pt-accent);
+    border-radius: 25px;
+    background-color: var(--pt-accent);
+    color: #171b20;
+    display: inline-block;
+    font-family: "Roboto Condensed", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    text-align: center;
+    transition: background .2s ease, transform .2s ease,
+                box-shadow .2s ease;
+}
+
+a.dl-mod:hover,
+a.dl-mod:focus {
+    background: var(--pt-accent-hover);
+    color: #171b20;
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(245, 166, 35, .25);
+}
+
+/* ---------- 16. Видео ---------- */
+
+.vyt {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: var(--pt-radius);
+    background: #000;
+}
+
+.vyt iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-width: 0;
+    outline-width: 0;
+}
+
+/* ---------- 17. Подвал ---------- */
+
+footer {
+    background: #11161c url(/uploads/bg1.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 25px 0;
+    color: var(--pt-text);
+    border-top: 2px solid var(--pt-accent-dark);
+}
+
+footer a {
+    color: var(--pt-accent);
+}
+
+footer a:hover {
+    color: var(--pt-accent-hover);
+}
+
+.columns {
+    padding: 10px 0;
+}
+
+ul.f-menu {
+    padding-left: 15px;
+}
+
+.copyright {
+    padding: 15px 0;
+    text-align: center;
+    border-top: 1px solid var(--pt-border);
+    color: var(--pt-text-muted);
+}
+
+/* ---------- 18. Дополнительные элементы ---------- */
+
+.y-share {
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+
+.mods-page .list-item h3 {
+    font-size: 16pt;
+}
+
+.row-block {
+    margin-bottom: 15px;
+}
+
+/* ---------- 19. FAQ ---------- */
+
+.faq-section {
+    margin: 35px 0;
+    padding: 25px;
+    background: #202731;
+    border: 1px solid var(--pt-border);
+    border-radius: 10px;
+}
+
+.faq-section .faq-title {
+    margin: 0 0 22px;
+    padding-bottom: 15px;
+    color: var(--pt-white);
+    font-size: 25px;
+    font-weight: 800;
+    border-bottom: 2px solid var(--pt-accent);
+}
+
+.faq-section .faq-item {
+    margin: 0 0 12px;
+    padding: 17px 20px;
+    background: #29313b;
+    border: 1px solid #394452;
+    border-left: 4px solid var(--pt-accent);
+    border-radius: 6px;
+    transition: border-color .2s ease, box-shadow .2s ease,
+                background .2s ease;
+}
+
+.faq-section .faq-item:last-child {
+    margin-bottom: 0;
+}
+
+.faq-section .faq-item:hover {
+    border-left-color: var(--pt-accent-hover);
+    background: #303a46;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, .2);
+}
+
+.faq-section .faq-question {
+    margin: 0 0 10px;
+    color: var(--pt-accent);
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.45;
+}
+
+.faq-section .faq-answer {
+    color: var(--pt-text-secondary);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.faq-section .faq-answer p {
+    margin: 0;
+}
+
+/* ==========================================================
+   АДАПТИВНАЯ ВЕРСТКА
+   Сохраняем исходные контрольные точки темы.
+   ========================================================== */
+
+@media (min-width: 1200px) {
+    .container {
+        /* Сохраняем исходную ширину контейнера */
+    }
+}
+
+@media (max-width: 1399px) {
+    .big-item-img img {
+        height: 435px;
+    }
+
+    .post-page article img {
+        max-width: 100%;
+    }
+
+    img.shop-img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 1200px) {
+    .big-item-img img {
+        height: 435px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .big-item-img img {
+        height: 436px;
+    }
+
+    .row-block .mini-item-img img {
+        height: 238px;
+    }
+
+    .row-block {
+        margin-bottom: 15px;
+    }
+
+    img.shop-img {
+        max-width: 227px;
+        height: auto;
+    }
+}
+
+@media (max-width: 991px) {
+    ul.h-menu li {
+        padding: 40px 10px;
+    }
+}
+
+@media (max-width: 960px) {
+    .mini-item-img img {
+        height: 203px;
+    }
+
+    img.site-logo {
+        width: 75px;
+        height: auto;
+    }
+
+    a.site-title {
+        font-size: 24px;
+    }
+
+    p.site-description {
+        width: 200px;
+    }
+
+    ul.h-menu li {
+        font-size: 15px;
+        padding: 40px 10px;
+    }
+
+    .big-item-img {
+        margin-bottom: 30px;
+    }
+
+    .mini-item-title {
+        padding: 10px 35px 15px;
+    }
+
+    .mini-one .mini-item-title h3,
+    .mini-two .mini-item-title h3 {
+        font-weight: 600;
+    }
+
+    .row-block .mini-item-img img {
+        height: 220px;
+    }
+
+    .row-block {
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .big-item-img img {
+        height: 380px;
+    }
+
+    .mini-item-img img {
+        height: 176px;
+    }
+
+    .list-item-img img {
+        height: 210px;
+    }
+
+    .row-block .mini-item-img img {
+        height: 270px;
+    }
+
+    .mini-one .mini-item .mini-item-title h3,
+    .mini-two .mini-item .mini-item-title h3 {
+        font-size: 18px;
+        line-height: 1.333;
+    }
+
+    .list-item h3 {
+        margin-top: 0;
+    }
+
+    ul.h-menu li.hide-mob {
+        display: none;
+    }
+}
+
+@media (max-width: 660px) {
+    .big-item-img img {
+        height: 370px;
+    }
+
+    ul.h-menu li {
+        font-size: 14px;
+        padding: 40px 7px;
+    }
+
+    img.site-logo {
+        width: 70px;
+    }
+
+    .mini-one .mini-item .mini-item-title h3,
+    .mini-two .mini-item .mini-item-title h3 {
+        line-height: 1.2;
+    }
+}
+
+@media (max-width: 640px) {
+    .mini-item-img img {
+        height: 326px;
+    }
+}
+
+@media (max-width: 610px) {
+    img.site-logo {
+        margin: 20px 0;
+    }
+
+    a.site-title {
+        font-size: 20px;
+    }
+
+    .site-description {
+        display: none;
+    }
+
+    a.site-title {
+        margin-bottom: 20px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .bott-right {
+        visibility: hidden;
+        display: none;
+    }
+}
+
+@media (max-width: 575px) {
+    .site-branding {
+        width: 350px;
+        margin: 0 auto;
+        float: none;
+    }
+
+    a.site-title {
+        font-size: 29px;
+    }
+
+    ul.h-menu {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    ul.h-menu li {
+        font-size: 18px;
+        padding: 15px 5px;
+    }
+
+    .row-block .mini-item-img img {
+        height: 295px;
+    }
+
+    .list-item-img img {
+        height: 295px;
+    }
+
+    .list-item h3 {
+        margin-top: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .big-item-img img {
+        height: 280px;
+    }
+
+    .mini-item-img img {
+        height: 280px;
+    }
+}
+
+@media (max-width: 360px) {
+    .site-branding {
+        width: 305px;
+    }
+
+    a.site-title {
+        font-size: 24px;
+    }
+
+    ul.h-menu {
+        display: none;
+    }
+
+    img.shop-img {
+        display: block;
+        max-width: 100%;
+    }
+}
+
+/* ---------- FAQ: мобильная версия ---------- */
+
+@media (max-width: 600px) {
+    .faq-section {
+        margin: 25px 0;
+        padding: 15px;
+    }
+
+    .faq-section .faq-title {
+        font-size: 21px;
+    }
+
+    .faq-section .faq-item {
+        padding: 14px 15px;
+    }
+
+    .faq-section .faq-question {
+        font-size: 16px;
+    }
+
+    .faq-section .faq-answer {
+        font-size: 14px;
+    }
+}
+
+/* ---------- Дополнительная мобильная полировка ---------- */
+
+@media (max-width: 575px) {
+    .post-page h1 {
+        font-size: 25px;
+        line-height: 1.3;
+    }
+
+    .post-page article h2 {
+        font-size: 22px;
+    }
+
+    .post-page article h3 {
+        font-size: 19px;
+    }
+
+    .big-item-title {
+        padding: 10px 20px 20px;
+    }
+
+    .big-item-title h3 {
+        width: 100%;
+        font-size: 23px;
+    }
+
+    .list-item {
+        margin-bottom: 22px;
+    }
+
+    article table {
+        display: block;
+        overflow-x: auto;
+    }
+}

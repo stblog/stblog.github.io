@@ -1,0 +1,591 @@
+/* ============================================================
+   PlayTanks — Style v1 «Dark Premium»
+   Только CSS, структура не меняется
+   ============================================================ */
+
+/* ---------- Базовые переменные ---------- */
+:root {
+    --pt-green: #577d15;
+    --pt-green-dark: #446210;
+    --pt-gold: #d5a12b;
+    --pt-gold-hover: #b98a1f;
+    --pt-dark: #1a1d21;
+    --pt-dark-2: #24282e;
+    --pt-text: #2b2f36;
+    --pt-muted: #6b7280;
+    --pt-bg-soft: #f6f7f9;
+    --pt-border: #e3e6eb;
+    --pt-radius: 10px;
+    --pt-shadow: 0 4px 18px rgba(20, 25, 40, 0.08);
+}
+
+/* ---------- Общие ссылки и типографика ---------- */
+body {
+    color: var(--pt-text);
+    font-family: "Roboto", "Helvetica Neue", Arial, sans-serif;
+    background: #ffffff;
+}
+
+a {
+    color: var(--pt-green);
+    text-decoration: none;
+    transition: color 0.18s ease;
+}
+a:focus, a:hover {
+    color: var(--pt-gold-hover);
+    text-decoration: underline;
+}
+
+/* ---------- Шапка ---------- */
+header {
+    background: var(--pt-dark);
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+    border-bottom: 3px solid var(--pt-gold);
+}
+
+a.site-title {
+    font-size: 36px;
+    color: #ffffff;
+    margin-top: 20px;
+    margin-bottom: 0;
+    line-height: 1.1;
+    display: inline-block;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+a.site-title:hover, a.site-title:focus {
+    text-decoration: none;
+    color: var(--pt-gold);
+}
+
+.site-description {
+    color: #aeb4bd;
+    margin-bottom: 30px;
+}
+
+/* ---------- Меню ---------- */
+.h-menu a, .list-item a {
+    color: #e8eaed;
+}
+.h-menu a {
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    font-weight: 600;
+    transition: color 0.18s ease;
+}
+.h-menu a:hover, .h-menu a:focus {
+    color: var(--pt-gold);
+    text-decoration: none;
+}
+ul.h-menu li {
+    display: inline-block;
+    float: left;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 40px 15px;
+}
+
+.h-menu a.promo-li {
+    color: #1a1d21;
+    background: var(--pt-gold);
+    border-radius: 25px;
+    padding: 4px 14px 7px;
+    font-weight: 700;
+}
+.h-menu a.promo-li:hover {
+    background: #e6b640;
+    color: #1a1d21;
+    text-decoration: none;
+}
+
+/* ---------- Заголовки статей ---------- */
+.post-page h1.post-title {
+    text-transform: none;
+}
+.category-page h1, .post-page h1 {
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: var(--pt-dark);
+}
+.post-page h1 {
+    border-bottom: 3px solid var(--pt-gold);
+    padding: 10px 0;
+    margin-bottom: 0;
+}
+
+.post-page article h2 {
+    color: var(--pt-dark);
+    font-weight: 700;
+}
+.post-page article h3 {
+    color: var(--pt-green);
+    font-weight: 700;
+}
+.post-page article h2, .post-page article h3 {
+    margin-top: 25px;
+}
+
+/* ---------- Блоки постов на главной ---------- */
+.top-posts {
+    background: linear-gradient(180deg, #15181c 0%, #1f242b 100%);
+    background-size: cover;
+    padding: 15px 0;
+}
+
+.main-page h2 {
+    margin-bottom: 25px;
+    color: var(--pt-dark);
+    font-weight: 800;
+}
+.main-page h2 strong {
+    border-bottom: 3px solid var(--pt-gold);
+    color: var(--pt-dark);
+}
+.main-page h4 strong {
+    border-bottom: 3px solid var(--pt-gold);
+    color: var(--pt-dark);
+}
+
+.big-item-title a, .mini-item-title a {
+    color: #fff;
+    text-decoration: none;
+}
+.big-item-title a:focus, .big-item-title a:hover,
+.mini-item-title a:focus, .mini-item-title a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.big-item, .mini-item {
+    position: relative;
+    border-radius: var(--pt-radius);
+    overflow: hidden;
+    box-shadow: var(--pt-shadow);
+}
+
+.big-item-img:before,
+.mini-item-img:before {
+    background: linear-gradient(360deg, rgba(10, 12, 16, 0.95) 0%, rgba(10, 12, 16, 0) 65%);
+}
+
+.big-item-title {
+    color: #ffffff;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 10px 35px 30px;
+    z-index: 2;
+}
+.big-item-title h3 {
+    font-family: poppins, sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    width: 80%;
+}
+.big-item-title time {
+    font-size: 14px;
+    font-style: italic;
+    color: var(--pt-gold);
+}
+.big-item-title .fa-calendar:before {
+    margin-right: 4px;
+}
+
+.mini-item-title {
+    color: #ffffff;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px 20px 7px;
+    z-index: 2;
+}
+.mini-item-title h3 {
+    display: none;
+    font-family: poppins, sans-serif;
+    font-size: 18px;
+    line-height: 1.333;
+    letter-spacing: -0.6px;
+}
+
+.mini-one {
+    margin-bottom: 13px;
+}
+
+/* ---------- Сайдбар ---------- */
+.sidebar {
+    margin-bottom: 50px;
+}
+.sidebar a {
+    color: var(--pt-dark);
+    transition: color 0.18s ease;
+}
+.sidebar a:hover, .sidebar a:focus {
+    text-decoration: none;
+    color: var(--pt-green);
+}
+.sidebar h2 {
+    font-family: poppins, sans-serif;
+    font-size: 18px;
+    line-height: 1.333;
+    letter-spacing: -0.6px;
+    margin: 5px 0 15px;
+    color: var(--pt-dark);
+    font-weight: 700;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--pt-gold);
+}
+.main-page .sidebar h4 {
+    margin-bottom: 25px;
+    color: var(--pt-dark);
+}
+
+/* ---------- Списки статей ---------- */
+article ul li {
+    margin-bottom: 7px;
+}
+article ul li, article ol li {
+    padding-bottom: 7px;
+}
+
+.list-item {
+    margin-bottom: 30px;
+}
+.list-item-img img {
+    max-width: 100%;
+    height: 183px;
+    object-fit: cover;
+    border-radius: var(--pt-radius);
+}
+.list-item h3 {
+    color: var(--pt-dark);
+    font-weight: 700;
+}
+
+/* ---------- Изображения ---------- */
+img.shop-img {
+    max-width: 100%;
+}
+.post-img {
+    max-width: 100%;
+    border-radius: var(--pt-radius);
+}
+.post-page article img {
+    max-width: 870px;
+    border-radius: var(--pt-radius);
+}
+img.shop-img {
+    border-radius: var(--pt-radius);
+    box-shadow: var(--pt-shadow);
+}
+
+/* ---------- Кнопка скачивания ---------- */
+a.dl-mod {
+    height: 50px;
+    padding: 14px 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(180deg, var(--pt-gold) 0%, #b98a1f 100%);
+    color: #1a1d21;
+    display: inline-block;
+    font-family: "Roboto Condensed", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    box-shadow: 0 4px 14px rgba(213, 161, 43, 0.35);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+a.dl-mod:hover, a.dl-mod:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(213, 161, 43, 0.45);
+    color: #1a1d21;
+    text-decoration: none;
+}
+
+/* ---------- Цитаты и таблицы ---------- */
+blockquote {
+    background: #fff8e6;
+    border-left: 4px solid var(--pt-gold);
+    font-weight: 600;
+    padding: 12px 18px 2px 22px;
+    margin: 20px 0;
+    border-radius: 0 var(--pt-radius) var(--pt-radius) 0;
+    color: var(--pt-text);
+}
+
+article table {
+    width: 100%;
+    border: none;
+    margin-bottom: 20px;
+    border-radius: var(--pt-radius);
+    overflow: hidden;
+    box-shadow: var(--pt-shadow);
+}
+article table thead th {
+    font-weight: 700;
+    text-align: left;
+    border: none;
+    padding: 12px 15px;
+    background: var(--pt-dark);
+    color: #fff;
+    font-size: 14px;
+}
+article table tbody td {
+    text-align: left;
+    border-left: 1px solid var(--pt-border);
+    border-right: 1px solid var(--pt-border);
+    padding: 10px 15px;
+    font-size: 14px;
+    vertical-align: top;
+}
+article table thead tr th:first-child,
+article table tbody tr td:first-child {
+    border-left: none;
+}
+article table thead tr th:last-child,
+article table tbody tr td:last-child {
+    border-right: none;
+}
+article table tbody tr:nth-child(even) {
+    background: #f8f9fb;
+}
+
+/* ---------- Видео ---------- */
+.vyt {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: var(--pt-radius);
+    box-shadow: var(--pt-shadow);
+    margin: 15px 0;
+}
+.vyt iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-width: 0;
+    outline-width: 0;
+}
+
+/* ---------- Футер ---------- */
+footer {
+    background: linear-gradient(180deg, #15181c 0%, #1f242b 100%);
+    background-size: cover;
+    padding: 15px 0;
+    color: #cfd3da;
+    border-top: 3px solid var(--pt-gold);
+}
+footer a {
+    color: #e8eaed;
+}
+footer a:hover, footer a:focus {
+    color: var(--pt-gold);
+}
+.columns {
+    padding: 10px 0;
+}
+ul.f-menu {
+    padding-left: 15px;
+}
+.copyright {
+    padding: 10px 0;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    color: #aeb4bd;
+}
+
+/* ---------- Вспомогательные ---------- */
+.site-branding {
+    float: left;
+}
+.site-branding .logo-link {
+    display: inline-block;
+    margin-right: 5px;
+    vertical-align: middle;
+}
+.site-branding .text-logo {
+    display: inline-block;
+    vertical-align: middle;
+}
+.category-page, .post-page article {
+    margin-bottom: 85px;
+}
+.main-page {
+    margin-bottom: 50px;
+}
+.y-share {
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+.pre-other-content {
+    margin-bottom: 20px;
+}
+.topmargin {
+    margin-top: 20px;
+}
+.main-page .topmargin {
+    margin-top: 45px;
+}
+.mods-page .list-item h3 {
+    font-size: 16pt;
+}
+
+/* ============================================================
+   FAQ — PlayTanks (переработано под тёмно-золотую тему)
+   ============================================================ */
+.faq-section {
+    margin: 35px 0;
+    padding: 25px;
+    background: var(--pt-bg-soft);
+    border: 1px solid var(--pt-border);
+    border-radius: var(--pt-radius);
+    box-shadow: var(--pt-shadow);
+}
+.faq-section .faq-title {
+    margin: 0 0 22px;
+    padding-bottom: 15px;
+    color: var(--pt-dark);
+    font-size: 25px;
+    font-weight: 800;
+    border-bottom: 3px solid var(--pt-gold);
+}
+.faq-section .faq-item {
+    margin: 0 0 12px;
+    padding: 17px 20px;
+    background: #ffffff;
+    border: 1px solid var(--pt-border);
+    border-left: 4px solid var(--pt-gold);
+    border-radius: 8px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+.faq-section .faq-item:last-child {
+    margin-bottom: 0;
+}
+.faq-section .faq-item:hover {
+    border-left-color: var(--pt-dark);
+    box-shadow: 0 4px 16px rgba(30, 50, 75, 0.10);
+    transform: translateX(2px);
+}
+.faq-section .faq-question {
+    margin: 0 0 10px;
+    color: var(--pt-dark);
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.45;
+}
+.faq-section .faq-answer {
+    color: var(--pt-muted);
+    font-size: 15px;
+    line-height: 1.7;
+}
+.faq-section .faq-answer p {
+    margin: 0;
+}
+
+/* ============================================================
+   Медиа-адаптивность
+   ============================================================ */
+
+@media (max-width: 1399px) {
+    .big-item-img img { height: 435px; }
+    .post-page article img { max-width: 100%; }
+    img.shop-img { max-width: 100%; height: auto; }
+}
+
+@media (max-width: 1200px) {
+    .big-item-img img { height: 435px; }
+}
+
+@media (max-width: 1024px) {
+    .big-item-img img { height: 436px; }
+    .row-block .mini-item-img img { height: 238px; }
+    .row-block { margin-bottom: 15px; }
+    img.shop-img { max-width: 227px; height: auto; }
+}
+
+@media (max-width: 991px) {
+    ul.h-menu li { padding: 40px 10px; }
+}
+
+@media (max-width: 960px) {
+    .mini-item-img img { height: 203px; }
+    img.site-logo { width: 75px; height: auto; }
+    a.site-title { font-size: 24px; }
+    p.site-description { width: 200px; }
+    ul.h-menu li { font-size: 15px; padding: 40px 10px; }
+    .big-item-img { margin-bottom: 30px; }
+    .mini-item-title { padding: 10px 35px 15px; }
+    .mini-one .mini-item-title h3, .mini-two .mini-item-title h3 { font-weight: 600; }
+    .row-block .mini-item-img img { height: 220px; }
+    .row-block { margin-bottom: 15px; }
+}
+
+@media (max-width: 768px) {
+    .big-item-img img { height: 380px; }
+    .mini-item-img img { height: 176px; }
+    .list-item-img img { height: 210px; }
+    .row-block .mini-item-img img { height: 270px; }
+    .mini-one .mini-item .mini-item-title h3,
+    .mini-two .mini-item .mini-item-title h3 {
+        font-size: 18px;
+        line-height: 1.333;
+    }
+    .list-item h3 { margin-top: 0; }
+    ul.h-menu li.hide-mob { display: none; }
+}
+
+@media (max-width: 660px) {
+    .big-item-img img { height: 370px; }
+    ul.h-menu li { font-size: 14px; padding: 40px 7px; }
+    img.site-logo { width: 70px; }
+    .mini-one .mini-item .mini-item-title h3,
+    .mini-two .mini-item .mini-item-title h3 { line-height: 1.2; }
+}
+
+@media (max-width: 640px) {
+    .mini-item-img img { height: 326px; }
+}
+
+@media (max-width: 610px) {
+    img.site-logo { margin: 20px 0; }
+    a.site-title { font-size: 20px; }
+    .site-description { display: none; }
+    a.site-title { margin-bottom: 20px; }
+}
+
+@media screen and (max-width: 600px) {
+    .bott-right { visibility: hidden; display: none; }
+
+    .faq-section { margin: 25px 0; padding: 15px; }
+    .faq-section .faq-title { font-size: 21px; }
+    .faq-section .faq-item { padding: 14px 15px; }
+    .faq-section .faq-question { font-size: 16px; }
+    .faq-section .faq-answer { font-size: 14px; }
+}
+
+@media (max-width: 575px) {
+    .site-branding { width: 350px; margin: 0 auto; float: none; }
+    a.site-title { font-size: 29px; }
+    ul.h-menu { display: flex; justify-content: space-around; }
+    ul.h-menu li { font-size: 18px; padding: 15px 5px; }
+    .row-block .mini-item-img img { height: 295px; }
+    .list-item-img img { height: 295px; }
+    .list-item h3 { margin-top: 15px; }
+}
+
+@media (max-width: 480px) {
+    .big-item-img img { height: 280px; }
+    .mini-item-img img { height: 280px; }
+}
+
+@media (max-width: 360px) {
+    .site-branding { width: 305px; }
+    a.site-title { font-size: 24px; }
+    ul.h-menu { display: none; }
+    img.shop-img { display: block; max-width: 100%; }
+}
