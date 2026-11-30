@@ -66,7 +66,7 @@ layout: default
 		</div>
 		<div class="row">
 				
-			{% for post in site.categories.guides limit:4 %} 
+			{% for post in site.categories.guides limit:4 offset:3 %} 
 				<div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 item-img">
 					<div class="mini-item row-block">
 						<a href="{{ post.url }}">
