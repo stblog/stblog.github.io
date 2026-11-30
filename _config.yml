@@ -25,3 +25,5 @@ exclude:
 - Gemfile.lock
 twitter:
   card: summary_large_image
+feed:
+  excerpt_only: true  
