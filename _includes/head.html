@@ -23,7 +23,24 @@
 	{% endif %}
 	  
 	<link href="/assets/css/bootstrap.min.css" rel="stylesheet">
-	<link rel="stylesheet" href="{{ "/assets/css/style.css" | relative_url }}">
+
+	<script>
+		(function() {
+		    const hour = new Date().getHours();
+		
+		    const css = document.createElement('link');
+		    css.rel = 'stylesheet';
+		
+		    if (hour >= 6 && hour < 18) {
+		        css.href = '{{ "/assets/css/style.css" | relative_url }}';
+		    } else {
+		        css.href = '{{ "/assets/css/dark.css" | relative_url }}';
+		    }
+		
+		    document.head.appendChild(css);
+		})();
+	</script>
+	
 	<link rel="stylesheet" href="{{ "/assets/css/font-awesome.min.css" | relative_url }}">
 
 	{%- feed_meta -%}
