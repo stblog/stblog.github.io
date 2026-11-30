@@ -4,8 +4,8 @@ date: 2026-11-30 03:37:00 Z
 categories:
   - guides
 header: "Полевая модернизация в Мире танков: уровни и улучшения"
-thumb: "polevaya-modernizaciya-mir-tankov.jpg"
-image: "/uploads/polevaya-modernizaciya-mir-tankov.jpg"
+thumb: "polevaya-modernizaciya-mir-tankov-lesta.jpg"
+image: "/uploads/polevaya-modernizaciya-mir-tankov-lesta.jpg"
 description: "Как работает полевая модернизация в Мире танков: уровни, базовые и парные модификации, альтернативные комплектации и дополнительные слоты оборудования. Как правильно улучшать технику."
 ---
 
