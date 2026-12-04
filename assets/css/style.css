@@ -520,7 +520,79 @@ article table tbody tr:nth-child(even){
 	}
 }
 
+/* Планшеты: вмещаем всё меню в одну строку без переносов */
+@media (min-width: 768px) and (max-width: 1199.98px) {
+	header .row {
+		align-items: center;
+	}
 
+	/* Немного сжимаем логотип и описание, чтобы освободить место для меню */
+	header .site-logo {
+		width: 64px;
+		height: 64px;
+		object-fit: cover;
+	}
+
+	header .site-description {
+		font-size: 13px;
+		line-height: 1.25;
+		margin-bottom: 0;
+	}
+
+	/* Выравниваем список меню по правому краю и запрещаем перенос строк */
+	header ul.h-menu {
+		display: flex;
+		flex-wrap: nowrap;
+		align-items: center;
+		justify-content: flex-end;
+		gap: 4px;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	header ul.h-menu li {
+		flex-shrink: 0;
+	}
+
+	header ul.h-menu li a {
+		display: inline-block;
+		padding: 6px 8px;
+		font-size: 12px;
+		line-height: 1.2;
+		white-space: nowrap;
+	}
+
+	header ul.h-menu li a.promo-li {
+		padding: 6px 10px;
+		font-size: 12px;
+	}
+}
+
+/* Узкие планшеты (768px–991px): даём меню чуть больше ширины за счёт колонки логотипа */
+@media (min-width: 768px) and (max-width: 991.98px) {
+	header .col-md-6:first-child,
+	header .col-sm-6:first-child {
+		flex: 0 0 36%;
+		max-width: 36%;
+	}
+
+	header .col-md-6:last-child,
+	header .col-sm-6:last-child {
+		flex: 0 0 64%;
+		max-width: 64%;
+	}
+
+	header ul.h-menu li a {
+		padding: 5px 6px;
+		font-size: 11px;
+	}
+
+	header ul.h-menu li a.promo-li {
+		padding: 5px 8px;
+		font-size: 11px;
+	}
+}
 
 
 
