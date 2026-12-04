@@ -365,6 +365,164 @@ article table tbody tr:nth-child(even){
 
 
 
+/* Базовые стили кнопки бургера (на ПК скрыта) */
+.mobile-menu-toggle {
+	display: none;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	padding: 0;
+	margin-left: auto;
+	background: #2b3035;
+	border: 1px solid rgba(255, 255, 255, 0.15);
+	border-radius: 6px;
+	cursor: pointer;
+	color: #fff;
+	transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.mobile-menu-toggle:hover,
+.mobile-menu-toggle:focus-visible {
+	background: #3a4148;
+	outline: none;
+}
+
+.mobile-menu-toggle__box {
+	position: relative;
+	width: 22px;
+	height: 16px;
+	display: inline-block;
+}
+
+.mobile-menu-toggle__line,
+.mobile-menu-toggle__line::before,
+.mobile-menu-toggle__line::after {
+	content: "";
+	position: absolute;
+	left: 0;
+	width: 100%;
+	height: 2px;
+	background-color: currentColor;
+	border-radius: 2px;
+	transition: transform 0.25s ease, opacity 0.2s ease, top 0.25s ease;
+}
+
+.mobile-menu-toggle__line {
+	top: 7px;
+}
+
+.mobile-menu-toggle__line::before {
+	top: -7px;
+}
+
+.mobile-menu-toggle__line::after {
+	top: 7px;
+}
+
+/* Анимация бургера в крестик при открытом меню */
+.mobile-menu-toggle.is-active .mobile-menu-toggle__line {
+	background-color: transparent;
+}
+
+.mobile-menu-toggle.is-active .mobile-menu-toggle__line::before {
+	top: 0;
+	transform: rotate(45deg);
+}
+
+.mobile-menu-toggle.is-active .mobile-menu-toggle__line::after {
+	top: 0;
+	transform: rotate(-45deg);
+}
+
+/* Адаптация для мобильных экранов */
+@media (max-width: 767.98px) {
+	header {
+		position: relative;
+		z-index: 1000;
+	}
+
+	header .row {
+		align-items: center;
+	}
+
+	/* Выравниваем логотип и кнопку бургера в одну линию */
+	header .site-branding {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+	}
+
+	header .site-logo {
+		width: 48px;
+		height: 48px;
+		object-fit: cover;
+		border-radius: 6px;
+		flex-shrink: 0;
+	}
+
+	header .site-title {
+		display: block;
+		line-height: 1.2;
+	}
+
+	header .site-description {
+		margin: 2px 0 0;
+		font-size: 12px;
+		line-height: 1.25;
+	}
+
+	.mobile-menu-toggle {
+		display: inline-flex;
+	}
+
+	/* Сворачиваем меню в выпадающий блок */
+	header ul.h-menu {
+		display: none;
+		flex-direction: column;
+		gap: 0;
+		margin: 10px 0 0;
+		padding: 8px 0;
+		list-style: none;
+		background: #ffffff;
+		border: 1px solid rgba(0, 0, 0, 0.12);
+		border-radius: 8px;
+		box-shadow: 0 10px 25px rgba(0, 0, 0, 0.14);
+	}
+
+	header ul.h-menu.is-open {
+		display: flex;
+	}
+
+	header ul.h-menu li {
+		width: 100%;
+		display: block !important; /* если нужно показывать пункты в мобильном меню */
+	}
+
+	header ul.h-menu li a {
+		display: block;
+		padding: 11px 16px;
+		white-space: nowrap;
+		text-decoration: none;
+		border-radius: 0;
+	}
+
+	header ul.h-menu li + li a {
+		border-top: 1px solid rgba(0, 0, 0, 0.06);
+	}
+
+	/* Аккуратный вид промо-пунктов внутри выпадающего списка */
+	header ul.h-menu li a.promo-li {
+		margin: 4px 10px;
+		padding: 9px 14px;
+		border-radius: 6px;
+		border-top: none;
+	}
+}
+
+
+
+
 
 /* media */	
 /* media */	
