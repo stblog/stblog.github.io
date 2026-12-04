@@ -496,7 +496,7 @@ article table tbody tr:nth-child(even){
 
 	header ul.h-menu li {
 		width: 100%;
-		display: block !important; /* если нужно показывать пункты в мобильном меню */
+		display: block;
 	}
 
 	header ul.h-menu li a {
