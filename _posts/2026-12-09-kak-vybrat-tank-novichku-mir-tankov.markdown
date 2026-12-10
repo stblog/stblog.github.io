@@ -195,7 +195,7 @@ categories:
 </ul>
 
 <blockquote>
-  <p>Перед первыми боями полезно изучить <a href="/gid-po-oborudovaniyu-mir-tankov" target="_blank">руководство по оборудованию</a> и статью об <a href="/ekipazh-mir-tankov" target="_blank">экипаже в Мире танков</a>. Эти материалы помогут правильно подготовить новую машину.</p>
+  <p>Перед первыми боями полезно изучить <a href="/oborudovanie-mir-tankov" target="_blank">руководство по оборудованию</a> и статью об <a href="/ekipazh-mir-tankov" target="_blank">экипаже в Мире танков</a>. Эти материалы помогут правильно подготовить новую машину.</p>
 </blockquote>
 
 <h2>Как понять, что вы выбрали подходящий танк</h2>
