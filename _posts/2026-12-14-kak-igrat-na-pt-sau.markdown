@@ -3,8 +3,8 @@ title: "Как играть на ПТ-САУ в Мире танков: такт�
 description: "Гайд по ПТ-САУ в Мире танков: выбор огневых позиций, маскировка, стрельба на дистанции, поддержка команды и тактика в конце боя."
 header: "ПТ-САУ в Мире танков: как наносить урон и оставаться незаметным"
 date: 2026-12-14 01:08:00 Z
-thumb: "pt-sau-mir-tankov.jpg"
-image: "/uploads/pt-sau-mir-tankov.jpg"
+thumb: "kak-igrat-na-pt-sau.jpg"
+image: "/uploads/kak-igrat-na-pt-sau.jpg"
 categories:
   - guides
 ---
