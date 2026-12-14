@@ -3,8 +3,8 @@ title: "Как играть на средних танках в Мире тан�
 description: "Полный гайд по средним танкам в Мире танков: выбор направления, фланговые атаки, поддержка союзников, стрельба и оборудование."
 header: "Средние танки в Мире танков: фланги, поддержка и эффективная атака"
 date: 2026-12-14 01:15:00 Z
-thumb: "srednie-tanki-mir-tankov.jpg"
-image: "/uploads/srednie-tanki-mir-tankov.jpg"
+thumb: "kak-igrat-na-srednih-tankah.jpg"
+image: "/uploads/kak-igrat-na-srednih-tankah.jpg"
 categories:
   - guides
 ---
